@@ -73,26 +73,69 @@ $$t = \frac{1}{f}$$
 Estimates processing delay as the reciprocal of operating frequency.
 
 Where:
+<h3 align="center">📖 Variable Definitions</h3>
 
-| Variable | Description |
-|---|---|
-| α | Activity factor |
-| C | Capacitance |
-| V | Supply voltage |
-| f | Operating frequency |
-| P | Power consumption |
-| E | Energy consumption |
-| t | Processing delay |
-
+<table align="center">
+  <tr>
+    <th align="center">Symbol</th>
+    <th align="left">Description</th>
+  </tr>
+  <tr>
+    <td align="center"><b>α</b></td>
+    <td>Activity factor</td>
+  </tr>
+  <tr>
+    <td align="center"><b>C</b></td>
+    <td>Capacitance</td>
+  </tr>
+  <tr>
+    <td align="center"><b>V</b></td>
+    <td>Supply voltage</td>
+  </tr>
+  <tr>
+    <td align="center"><b>f</b></td>
+    <td>Operating frequency</td>
+  </tr>
+  <tr>
+    <td align="center"><b>P</b></td>
+    <td>Power consumption</td>
+  </tr>
+  <tr>
+    <td align="center"><b>E</b></td>
+    <td>Energy consumption</td>
+  </tr>
+  <tr>
+    <td align="center"><b>t</b></td>
+    <td>Processing delay</td>
+  </tr>
+</table>
 ## 🛠️ Built With
+<h2 align="center">🛠️ Built With</h2>
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Webpage structure |
-| CSS3 | Styling and responsive layout |
-| JavaScript | Calculations and interactive functionality |
-| Chart.js | Energy-delay graph visualization |
-
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/><br/>
+      <b>HTML5</b><br/>
+      <sub>Webpage Structure</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/><br/>
+      <b>CSS3</b><br/>
+      <sub>Styling & Layout</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/><br/>
+      <b>JavaScript</b><br/>
+      <sub>Calculations & Logic</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://www.chartjs.org/img/chartjs-logo.svg" width="40"/><br/>
+      <b>Chart.js</b><br/>
+      <sub>Data Visualization</sub>
+    </td>
+  </tr>
+</table>
 ## 🚀 Getting Started
 
 Want to run the project locally?
