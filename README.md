@@ -44,31 +44,33 @@ The application uses simplified processor power models.
 
 **1. Dynamic Power**
 
-\[
-P_{dynamic} = \alpha \times C \times V^2 \times f
-\]
+$$P_{dynamic} = \alpha \times C \times V^2 \times f$$
+
+Represents power consumed due to switching activity within the processor.
 
 **2. Static Power**
 
-Estimated using the simplified leakage model implemented in the application.
+$$P_{static} = V \times L$$
+
+Estimates leakage power based on supply voltage and the leakage constant.
 
 **3. Total Power**
 
-\[
-P_{total} = P_{dynamic} + P_{static}
-\]
+$$P_{total} = P_{dynamic} + P_{static}$$
+
+Calculates the combined dynamic and static power consumption.
 
 **4. Energy**
 
-\[
-E = P_{total} \times t
-\]
+$$E = P_{total} \times t$$
+
+Calculates the energy consumed during the estimated processing time.
 
 **5. Processing Delay**
 
-\[
-t = \frac{1}{f}
-\]
+$$t = \frac{1}{f}$$
+
+Estimates processing delay as the reciprocal of operating frequency.
 
 Where:
 
