@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="https://power-consumption.netlify.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-d4af37?style=for-the-badge" />
+    <p align="center">
+  <a href="https://power-consumption.netlify.app/">🌐 Open Live Website</a>
+</p>
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
