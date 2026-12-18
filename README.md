@@ -73,41 +73,45 @@ $$t = \frac{1}{f}$$
 Estimates processing delay as the reciprocal of operating frequency.
 
 Where:
-<h3 align="center">📖 Variable Definitions</h3>
+<h2>📖 Variable Definitions</h2>
 
-<table align="center">
-  <tr>
-    <th align="center">Symbol</th>
-    <th align="left">Description</th>
-  </tr>
-  <tr>
-    <td align="center"><b>α</b></td>
-    <td>Activity factor</td>
-  </tr>
-  <tr>
-    <td align="center"><b>C</b></td>
-    <td>Capacitance</td>
-  </tr>
-  <tr>
-    <td align="center"><b>V</b></td>
-    <td>Supply voltage</td>
-  </tr>
-  <tr>
-    <td align="center"><b>f</b></td>
-    <td>Operating frequency</td>
-  </tr>
-  <tr>
-    <td align="center"><b>P</b></td>
-    <td>Power consumption</td>
-  </tr>
-  <tr>
-    <td align="center"><b>E</b></td>
-    <td>Energy consumption</td>
-  </tr>
-  <tr>
-    <td align="center"><b>t</b></td>
-    <td>Processing delay</td>
-  </tr>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="20%" align="left">Symbol</th>
+      <th width="80%" align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>α</b></td>
+      <td>Activity factor</td>
+    </tr>
+    <tr>
+      <td><b>C</b></td>
+      <td>Capacitance</td>
+    </tr>
+    <tr>
+      <td><b>V</b></td>
+      <td>Supply voltage</td>
+    </tr>
+    <tr>
+      <td><b>f</b></td>
+      <td>Operating frequency</td>
+    </tr>
+    <tr>
+      <td><b>P</b></td>
+      <td>Power consumption</td>
+    </tr>
+    <tr>
+      <td><b>E</b></td>
+      <td>Energy consumption</td>
+    </tr>
+    <tr>
+      <td><b>t</b></td>
+      <td>Processing delay</td>
+    </tr>
+  </tbody>
 </table>
 ## 🛠️ Built With
 <h2 align="center">🛠️ Built With</h2>
