@@ -4,11 +4,6 @@
   <b>An interactive processor power analysis and energy-efficiency visualization tool.</b>
 </p>
 
-
-<p align="center">
-  <b>An interactive processor power analysis and energy-efficiency visualization tool.</b>
-</p>
-
 <p align="center">
   <a href="https://power-consumption.netlify.app/">
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-d4af37?style=for-the-badge" alt="Live demo" />
