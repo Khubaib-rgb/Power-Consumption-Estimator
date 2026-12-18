@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="./screehshot.png" alt="Power Consumption Estimator screenshot" width="800" />
+  <img src="docs/screenshot.png" alt="Power Consumption Estimator screenshot" width="500" />
 </p>
 
 ---
