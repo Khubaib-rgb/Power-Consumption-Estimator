@@ -14,11 +14,9 @@
   <img src="https://img.shields.io/badge/Course-Computer_Architecture-8A2BE2?style=for-the-badge" alt="Computer Architecture project" />
 </p>
 
-<!-- Add a screenshot: save it as docs/screenshot.png, then uncomment the block below.
 <p align="center">
-  <img src="docs/screenshot.png" alt="Power Consumption Estimator screenshot" width="800" />
+  <img src="./screehshot.png" alt="Power Consumption Estimator screenshot" width="800" />
 </p>
--->
 
 ---
 
