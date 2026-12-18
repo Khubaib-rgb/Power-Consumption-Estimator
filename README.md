@@ -91,30 +91,22 @@ Energy consumed over the estimated processing time.
 
 ## 🛠️ Built With
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/><br/>
-      <b>HTML5</b><br/>
-      <sub>Webpage Structure</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/><br/>
-      <b>CSS3</b><br/>
-      <sub>Styling & Layout</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/><br/>
-      <b>JavaScript</b><br/>
-      <sub>Calculations & Logic</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://www.chartjs.org/img/chartjs-logo.svg" width="40" alt="Chart.js"/><br/>
-      <b>Chart.js</b><br/>
-      <sub>Data Visualization</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.chartjs.org/img/chartjs-logo.svg" width="48" height="48" alt="Chart.js" title="Chart.js" />
+</p>
+
+<p align="center">
+  <b>HTML5</b> – structure &nbsp;•&nbsp;
+  <b>CSS3</b> – styling & layout &nbsp;•&nbsp;
+  <b>JavaScript</b> – calculations & logic &nbsp;•&nbsp;
+  <b>Chart.js</b> – data visualization
+</p>
 
 ## 🚀 Getting Started
 
