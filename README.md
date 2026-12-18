@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="Power Consumption Estimator screenshot" width="500" />
+  <img src="screenshot.png" alt="Power Consumption Estimator screenshot" width="500" />
 </p>
 
 ---
@@ -27,6 +27,10 @@
 Users can adjust **frequency**, **voltage**, and **activity factor** to calculate dynamic power, static power, total power, energy consumption, and processing delay.
 
 The app also includes an interactive **Energy-Delay Trade-off Graph** for exploring the relationship between processor performance and energy efficiency.
+
+## 🎯 Project Objective
+
+To demonstrate fundamental computer architecture concepts through a practical, interactive web application, giving a visual understanding of how operating parameters affect power consumption, energy usage, and performance.
 
 ## ✨ Features
 
@@ -110,15 +114,11 @@ cd YOUR-REPOSITORY
 
 **3. Run the application**
 
-Open `index.html` in your browser. No build tools are required.
+Open `Power.html` in your browser. No build tools are required.
 
 ## 🌐 Live Demo
 
 👉 **https://power-consumption.netlify.app/**
-
-## 🎯 Project Objective
-
-To demonstrate fundamental computer architecture concepts through a practical, interactive web application, giving a visual understanding of how operating parameters affect power consumption, energy usage, and performance.
 
 ## 👨‍💻 Developed By
 
