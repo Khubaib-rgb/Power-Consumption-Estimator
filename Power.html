@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power consumption estimator</title>
+    <link rel="stylesheet" href="./Consumption.css">
+</head>
+
+<body>
+    <section id="header">
+        <h1>Power Consumption Estimator</h1>
+
+        <p id="aura">BOUGHT TO YOU BY Khubaib Ahmed & Abu Bakr</p>
+        <br>
+
+        <p>An interactive web application that models dynamic and static power consumption in a simple processor. User can move frequency, voltage, and activity factor to be able to calculate power consumption, energy usage, and delay. The application also visualizes the energy-delay trade off through a graph helping the user to understand the relationship between processor performance and energy efficiency.</p>
+        <br>
+    </section>
+
+    <section id="inputs">
+        <h2>Enter The Values For The Following</h2>
+
+        <label for="freq">Frequency</label>
+        <input type="number" id="freq" placeholder="Enter the frequency in (GHz)">
+
+        <label for="volt">Voltage</label>
+        <input type="number" id="volt" placeholder="Enter the voltage (V)">
+
+        <label for="act">Activity Factor</label>
+        <input type="number" id="act" placeholder="Enter the activity factor (0-1)">
+
+        <div id="btnrow">
+            <button type="button" id="calcbtn">Calculate</button>
+            <button type="button" id="resetbtn">Reset</button>
+        </div>
+    </section>
+
+    <section id="outputs">
+        <h2>Calculation Results</h2>
+
+        <div id="dynbox">
+            <h2>Dynamic Power</h2>
+            <output id="dynout"></output>
+        </div>
+
+        <div id="stabox">
+            <h2>Static Power</h2>
+            <output id="staout"></output>
+        </div>
+
+        <div id="totbox">
+            <h2>Total Power</h2>
+            <output id="totout"></output>
+        </div>
+
+        <div id="enbox">
+            <h2>Energy</h2>
+            <output id="enout"></output>
+        </div>
+
+        <div id="delbox">
+            <h2>Delay</h2>
+            <output id="delout"></output>
+        </div>        
+    </section>
+
+    <section id="graphsec">
+        <h2>Energy Delay Trade-off Graph</h2>
+        <canvas id="powercanvas"></canvas>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./Estimator.js"></script>
+</body>
+</html>
