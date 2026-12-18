@@ -73,54 +73,17 @@ $$t = \frac{1}{f}$$
 Estimates processing delay as the reciprocal of operating frequency.
 
 Where:
-<h2>📖 Variable Definitions</h2>
+### 📖 Variable Definitions
 
-<table>
-  <thead>
-    <tr>
-      <th>Symbol</th>
-      <th>Description</th>
-      <th>Used In</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>α</b></td>
-      <td>Activity factor – switching activity of the processor</td>
-      <td>Dynamic Power</td>
-    </tr>
-    <tr>
-      <td><b>C</b></td>
-      <td>Capacitance – represents circuit capacitance</td>
-      <td>Dynamic Power</td>
-    </tr>
-    <tr>
-      <td><b>V</b></td>
-      <td>Supply voltage – operating voltage of the processor</td>
-      <td>Dynamic & Static Power</td>
-    </tr>
-    <tr>
-      <td><b>f</b></td>
-      <td>Operating frequency – processor cycles per second</td>
-      <td>Power & Delay</td>
-    </tr>
-    <tr>
-      <td><b>P</b></td>
-      <td>Power consumption – rate of electrical energy usage</td>
-      <td>Total Power</td>
-    </tr>
-    <tr>
-      <td><b>E</b></td>
-      <td>Energy consumption – total energy used over time</td>
-      <td>Energy Calculation</td>
-    </tr>
-    <tr>
-      <td><b>t</b></td>
-      <td>Processing delay – estimated time per processor cycle</td>
-      <td>Delay & Energy</td>
-    </tr>
-  </tbody>
-</table>
+| Symbol | Variable | Definition |
+| :---: | :--- | :--- |
+| `α` | Activity factor | Switching activity of the processor |
+| `C` | Capacitance | Circuit capacitance |
+| `V` | Supply voltage | Operating voltage of the processor |
+| `f` | Operating frequency | Processor cycles per second |
+| `P` | Power consumption | Rate of electrical energy usage |
+| `E` | Energy consumption | Total energy used over time |
+| `t` | Processing delay | Estimated time per processor cycle |
 ## 🛠️ Built With
 <h2 align="center">🛠️ Built With</h2>
 
