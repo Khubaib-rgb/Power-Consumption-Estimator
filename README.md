@@ -14,10 +14,6 @@
   <img src="https://img.shields.io/badge/Course-Computer_Architecture-8A2BE2?style=for-the-badge" alt="Computer Architecture project" />
 </p>
 
-<p align="center">
-  <img src="screenshot.png" alt="Power Consumption Estimator screenshot" width="500" />
-</p>
-
 ---
 
 ## 📌 About The Project
