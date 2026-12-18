@@ -75,41 +75,49 @@ Estimates processing delay as the reciprocal of operating frequency.
 Where:
 <h2>📖 Variable Definitions</h2>
 
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th width="20%" align="left">Symbol</th>
-      <th width="80%" align="left">Description</th>
+      <th>Symbol</th>
+      <th>Description</th>
+      <th>Used In</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><b>α</b></td>
-      <td>Activity factor</td>
+      <td>Activity factor – switching activity of the processor</td>
+      <td>Dynamic Power</td>
     </tr>
     <tr>
       <td><b>C</b></td>
-      <td>Capacitance</td>
+      <td>Capacitance – represents circuit capacitance</td>
+      <td>Dynamic Power</td>
     </tr>
     <tr>
       <td><b>V</b></td>
-      <td>Supply voltage</td>
+      <td>Supply voltage – operating voltage of the processor</td>
+      <td>Dynamic & Static Power</td>
     </tr>
     <tr>
       <td><b>f</b></td>
-      <td>Operating frequency</td>
+      <td>Operating frequency – processor cycles per second</td>
+      <td>Power & Delay</td>
     </tr>
     <tr>
       <td><b>P</b></td>
-      <td>Power consumption</td>
+      <td>Power consumption – rate of electrical energy usage</td>
+      <td>Total Power</td>
     </tr>
     <tr>
       <td><b>E</b></td>
-      <td>Energy consumption</td>
+      <td>Energy consumption – total energy used over time</td>
+      <td>Energy Calculation</td>
     </tr>
     <tr>
       <td><b>t</b></td>
-      <td>Processing delay</td>
+      <td>Processing delay – estimated time per processor cycle</td>
+      <td>Delay & Energy</td>
     </tr>
   </tbody>
 </table>
