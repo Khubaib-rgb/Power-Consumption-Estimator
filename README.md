@@ -9,13 +9,9 @@
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-d4af37?style=for-the-badge" alt="Live demo" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Hosted_on-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Hosted on Netlify" />
   &nbsp;
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/Course-Computer_Architecture-8A2BE2?style=for-the-badge" alt="Computer Architecture project" />
 </p>
 
 <!-- Add a screenshot: save it as docs/screenshot.png, then uncomment the block below.
@@ -92,20 +88,10 @@ Energy consumed over the estimated processing time.
 ## 🛠️ Built With
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" title="HTML5" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" title="CSS3" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://www.chartjs.org/img/chartjs-logo.svg" width="48" height="48" alt="Chart.js" title="Chart.js" />
-</p>
-
-<p align="center">
-  <b>HTML5</b> – structure &nbsp;•&nbsp;
-  <b>CSS3</b> – styling & layout &nbsp;•&nbsp;
-  <b>JavaScript</b> – calculations & logic &nbsp;•&nbsp;
-  <b>Chart.js</b> – data visualization
+  <img src="https://img.shields.io/badge/HTML5-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 – structure" />
+  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 – styling" />
+  <img src="https://img.shields.io/badge/JavaScript-Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript – logic" />
+  <img src="https://img.shields.io/badge/Chart.js-Graphs-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js – graphs" />
 </p>
 
 ## 🚀 Getting Started
